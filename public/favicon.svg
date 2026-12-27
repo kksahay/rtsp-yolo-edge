@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#0B0D10"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" stroke="#222832" stroke-width="1.5"/>
+  <!-- Corner optical brackets -->
+  <path d="M13 24V15C13 13.895 13.895 13 15 13H24" stroke="#F4F6F8" stroke-width="3.2" stroke-linecap="square"/>
+  <path d="M40 13H49C50.105 13 51 13.895 51 15V24" stroke="#F4F6F8" stroke-width="3.2" stroke-linecap="square"/>
+  <path d="M51 40V49C51 50.105 50.105 51 49 51H40" stroke="#F4F6F8" stroke-width="3.2" stroke-linecap="square"/>
+  <path d="M24 51H15C13.895 51 13 50.105 13 49V40" stroke="#F4F6F8" stroke-width="3.2" stroke-linecap="square"/>
+  <!-- Precision target reticle -->
+  <rect x="24" y="24" width="16" height="16" rx="2.5" stroke="#FF5A1F" stroke-width="2.6"/>
+  <circle cx="32" cy="32" r="3.5" fill="#FF5A1F"/>
+  <!-- Hairline cross ticks -->
+  <line x1="32" y1="18" x2="32" y2="21.5" stroke="#FF5A1F" stroke-width="2"/>
+  <line x1="32" y1="42.5" x2="32" y2="46" stroke="#FF5A1F" stroke-width="2"/>
+  <line x1="18" y1="32" x2="21.5" y2="32" stroke="#FF5A1F" stroke-width="2"/>
+  <line x1="42.5" y1="32" x2="46" y2="32" stroke="#FF5A1F" stroke-width="2"/>
+</svg>

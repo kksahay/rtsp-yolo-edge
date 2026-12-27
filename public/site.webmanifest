@@ -1,0 +1,26 @@
+{
+  "name": "RTSP YOLO Edge",
+  "short_name": "YOLO Edge",
+  "description": "Real-time YOLO-style object detection & KPI telemetry console on Cloudflare Workers and TanStack Start.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0D10",
+  "theme_color": "#0B0D10",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
