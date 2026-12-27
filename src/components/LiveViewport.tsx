@@ -195,11 +195,17 @@ export function LiveViewport({
     });
   }, [onAnalyzeFrame]);
 
-  // Reset ready state when feed switches
+  // Sync ready state if SSR video already loaded before React hydration
   useEffect(() => {
-    setVideoReady(false);
-    setVideoError(null);
-    setCurrentTime(0);
+    const video = videoRef.current;
+    if (video && video.readyState >= 2) {
+      setVideoReady(true);
+      setVideoError(null);
+    } else {
+      setVideoReady(false);
+      setVideoError(null);
+      setCurrentTime(0);
+    }
     initialScannedFeedRef.current = null;
   }, [feed.id]);
 
@@ -403,7 +409,16 @@ export function LiveViewport({
             setVideoReady(true);
             setVideoError(null);
           }}
-          onTimeUpdate={(e) => setCurrentTime(e.currentTarget.currentTime)}
+          onCanPlay={() => {
+            setVideoReady(true);
+            setVideoError(null);
+          }}
+          onTimeUpdate={(e) => {
+            if (!videoReady && e.currentTarget.readyState >= 2) {
+              setVideoReady(true);
+            }
+            setCurrentTime(e.currentTarget.currentTime);
+          }}
           onPlay={() => setIsPlaying(true)}
           onPause={() => setIsPlaying(false)}
           onError={() =>
